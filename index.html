@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TIRAZ — Designed by Amr Selim</title>
+<meta name="description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
+<link rel="canonical" href="https://parallax-amr-sliem.vercel.app/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Amr Selim">
+<meta name="theme-color" content="#fdfdfd">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TIRAZ">
+<meta property="og:title" content="TIRAZ — Designed by Amr Selim">
+<meta property="og:description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
+<meta property="og:url" content="https://parallax-amr-sliem.vercel.app/">
+<meta property="og:image" content="https://parallax-amr-sliem.vercel.app/og-6befd62a.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TIRAZ — architectural project designed by Amr Selim">
+<meta property="og:video" content="https://parallax-amr-sliem.vercel.app/media/tiraz-854.e93fff73.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="854">
+<meta property="og:video:height" content="480">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TIRAZ — Designed by Amr Selim">
+<meta name="twitter:description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
+<meta name="twitter:image" content="https://parallax-amr-sliem.vercel.app/og-6befd62a.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/jost-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/media/poster-854.808e4828.webp 854w" imagesizes="(max-width:599px) and (max-aspect-ratio:1/1) 125vw, (max-aspect-ratio:1/1) 92vw, 82vw" fetchpriority="high">
+<script>document.documentElement.className="js"</script>
+<style>:root{--ar:854 / 480;--arn:1.7792}
+@font-face{font-family:"Jost";src:url(/fonts/jost-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url(/fonts/plex-mono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{
+--white:#fdfdfd;--paper:#f4f1ec;--beige:#d8ccb7;--beige-d:#b9ab92;
+--warm:#8b8378;--warm-l:#c4bdb2;--char:#1d1c1a;--ink:#121110;
+--hair:rgba(29,28,26,.14);--w0:rgba(253,253,253,0);
+--ease:cubic-bezier(.16,.84,.24,1);--ease-io:cubic-bezier(.65,0,.35,1);
+--gut:clamp(16px,4vw,56px);--bar:56px;
+--sans:"Jost",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+--mono:"Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--white);scroll-behavior:auto}
+body{margin:0;background:var(--white);color:var(--char);font:300 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--mono);font-size:10.5px;line-height:1.4;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero{position:relative;z-index:0;min-height:100svh;display:flex;flex-direction:column;background:var(--white)}
+.pin .hero{position:sticky;top:0}
+.bar{position:absolute;inset:0 0 auto;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);z-index:4}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--char)}
+.brand svg{width:17px;height:17px}
+.bar-r{display:flex;align-items:center;gap:10px;color:var(--warm)}
+.bar-r i{width:5px;height:5px;background:var(--char);transition:opacity .4s}
+.hero:not(.playing) .bar-r i{opacity:.25}
+.hero-inner{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3.4svh,34px);
+padding:calc(var(--bar) + 10px) var(--gut) 84px;
+transform:scale(calc(1 - var(--p,0) * .045));opacity:calc(1 - var(--p,0) * .6);transform-origin:50% 35%;will-change:transform}
+.title{position:relative;margin:0;font-weight:300;font-size:calc((100vw - 2 * var(--gut)) / 6.02);line-height:.86;letter-spacing:.14em;margin-right:-.14em;white-space:nowrap;color:var(--char);user-select:none}
+.title .solid{position:relative;display:block}
+.title .sl{display:block;transition:transform 1.7s var(--ease) var(--d,0s),opacity .9s linear var(--d,0s)}
+.title .sl+.sl{position:absolute;inset:0}
+.title .sl:nth-child(1){clip-path:inset(-10% 0 63% 0);--dx:-12%;--d:.15s}
+.title .sl:nth-child(2){clip-path:inset(37% 0 31% 0);--dx:9%;--d:.27s}
+.title .sl:nth-child(3){clip-path:inset(69% 0 -10% 0);--dx:-5%;--d:.39s}
+.title .ghost{position:absolute;inset:0;color:transparent;-webkit-text-stroke:1px var(--beige-d);
+transform:translate(calc(.05em + var(--p,0) * .18em + var(--mx,0) * 7px),calc(-.05em - var(--p,0) * .06em + var(--my,0) * 5px));
+transition:opacity 1.4s linear .9s}
+.screen-wrap{position:relative}
+.stage-box{position:relative;width:100%}
+.screen{position:relative;width:100%;aspect-ratio:var(--ar);background:var(--white);overflow:hidden}
+.screen picture,.screen img,.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen video{opacity:0;transition:opacity 1s var(--ease)}
+.started .screen video{opacity:1}
+.feather{position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(90deg,var(--white),var(--w0) 8%,var(--w0) 92%,var(--white)),linear-gradient(var(--white),var(--w0) 6%,var(--w0) 90%,var(--white))}
+.reg{position:absolute;width:11px;height:11px;border:0 solid var(--warm);pointer-events:none;z-index:2}
+.reg.tl{top:-12px;left:-12px;border-width:1px 0 0 1px}.reg.tr{top:-12px;right:-12px;border-width:1px 1px 0 0}
+.reg.bl{bottom:-12px;left:-12px;border-width:0 0 1px 1px}.reg.br{bottom:-12px;right:-12px;border-width:0 1px 1px 0}
+.scan{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--char);transform:scaleX(0);transform-origin:0 50%;opacity:0;pointer-events:none;z-index:3}
+.tap{position:absolute;inset:0;margin:auto;width:88px;height:88px;display:none;place-items:center;gap:6px;z-index:3;
+background:rgba(253,253,253,.82);border:1px solid var(--char);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tap svg{width:16px;height:16px}
+.needs-tap .tap{display:grid}
+.ctl.fs-exit{position:absolute;top:16px;right:16px;display:none;z-index:4;background:var(--white)}
+.screen-wrap:fullscreen{background:var(--white);display:grid;place-items:center}
+.screen-wrap:fullscreen .stage-box{width:100%;height:100%}
+.screen-wrap:fullscreen .screen{width:100%;height:100%;aspect-ratio:auto;clip-path:none}
+.screen-wrap:fullscreen video,.screen-wrap:fullscreen img{object-fit:contain}
+.screen-wrap:fullscreen .feather,.screen-wrap:fullscreen .reg{display:none}
+.screen-wrap:fullscreen .ctl.fs-exit{display:grid}
+.meta{display:flex;flex-direction:column;gap:12px}
+.credit{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.25em .9em}
+.credit .who{font-size:13px;font-weight:450;letter-spacing:.3em}
+.credit .mono{color:var(--warm)}
+.controls{display:flex;align-items:center;gap:12px}
+.ctl{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid var(--hair);transition:background-color .35s,color .35s,border-color .35s}
+.ctl svg{width:14px;height:14px}
+@media (hover:hover){.ctl:hover{background:var(--char);border-color:var(--char);color:var(--white)}}
+.ctl .i-play,.playing .ctl .i-pause{display:block}.ctl .i-pause,.playing .ctl .i-play{display:none}
+.track{position:relative;flex:1;height:44px;cursor:pointer;touch-action:none}
+.track::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--warm-l)}
+.fill{position:absolute;left:0;right:0;top:calc(50% - .5px);height:1px;background:var(--char);transform:scaleX(0);transform-origin:0 50%}
+.track b{position:absolute;top:calc(50% - 4px);width:1px;height:9px;background:var(--warm)}
+.tc{min-width:13.5ch;text-align:right;color:var(--warm);font-variant-numeric:tabular-nums}
+.cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--warm);text-decoration:none;z-index:2}
+.cue i{width:1px;height:34px;background:linear-gradient(var(--warm),var(--w0));transform-origin:50% 0;animation:cue 2.6s var(--ease-io) infinite}
+@keyframes cue{0%{transform:scaleY(0)}45%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:599px) and (max-aspect-ratio:1/1){
+.screen-wrap{margin-inline:calc(-1 * var(--gut))}
+.screen{aspect-ratio:1.16}
+.reg.tl,.reg.bl{left:var(--gut)}.reg.tr,.reg.br{right:var(--gut)}
+.reg.tl,.reg.tr{top:-16px}.reg.bl,.reg.br{bottom:-16px}
+}
+@media (min-aspect-ratio:1/1){
+:root{--bar:64px}
+.hero-inner{display:grid;height:100svh;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) auto;
+grid-template-areas:"screen screen" "title meta";gap:clamp(14px,3svh,30px) 48px;padding:var(--bar) var(--gut) clamp(18px,4.4svh,44px)}
+.screen-wrap{grid-area:screen;container-type:size;display:grid;place-items:center;min-height:0}
+.stage-box{width:min(100cqw,calc(100cqh * var(--arn)))}
+.title-wrap{grid-area:title;align-self:end;min-width:0}
+.title{font-size:min(7.3vw,12svh)}
+.meta{grid-area:meta;align-self:end;align-items:flex-end;width:min(440px,36vw)}
+.controls{width:100%}
+.cue{display:none}
+}
+main{position:relative;z-index:1}
+.sec{display:flex;align-items:center;gap:14px;margin:0 0 clamp(40px,8svh,88px)}
+.sec .rule{width:44px;height:1px;background:currentColor;opacity:.55}
+.concept{position:relative;background:var(--char);color:var(--paper);padding:clamp(96px,17svh,190px) var(--gut) clamp(104px,18svh,210px);min-height:100svh;overflow:hidden}
+.concept::before{content:"";position:absolute;inset:0 var(--gut);pointer-events:none;
+background:linear-gradient(90deg,rgba(244,241,236,.07) 1px,transparent 1px) 0 0/25% 100%,linear-gradient(90deg,transparent calc(100% - 1px),rgba(244,241,236,.07) 1px)}
+.concept .sec{color:var(--beige-d);position:relative}
+.statement{position:relative;margin:0;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(32px,7.6vw,88px);line-height:1.07;letter-spacing:-.012em;max-width:15.6em;text-wrap:balance}
+.statement .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .08em .1em 0;margin:0 -.08em -.1em 0}
+.statement .w>span{display:inline-block;transition:transform 1.15s var(--ease) calc(var(--i) * 26ms),opacity .8s linear calc(var(--i) * 26ms)}
+.concept-body{position:relative;margin-top:clamp(48px,9svh,104px);display:grid;gap:28px;align-items:end}
+.concept-body p{margin:0;max-width:33em;font-size:clamp(16px,1.2vw,19px);line-height:1.78;color:var(--warm-l)}
+.concept-body .sig{color:var(--beige-d)}
+@media (min-width:900px){.concept-body{grid-template-columns:repeat(12,minmax(0,1fr))}.concept-body .sig{grid-column:1/6}.concept-body p{grid-column:7/13}}
+.sequence{position:relative;background:var(--paper);padding:clamp(88px,15svh,170px) 0}
+.sequence .sec{padding:0 var(--gut);color:var(--warm)}
+.views{list-style:none;margin:0;padding:0 var(--gut) 6px;display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,440px);gap:14px;
+overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:none;overscroll-behavior-x:contain}
+.views::-webkit-scrollbar{display:none}
+.views li{scroll-snap-align:start}
+@media (min-width:900px){.views{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.6vw,28px);overflow:visible}}
+.view{display:block;width:100%;text-align:left}
+.view .frame{position:relative;display:block;aspect-ratio:var(--ar);background:var(--white);overflow:hidden;box-shadow:0 0 0 1px var(--hair)}
+.view img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.view .cap{display:flex;justify-content:space-between;gap:12px;margin-top:14px;color:var(--warm)}
+.view .cap span:first-child{color:var(--char)}
+.view .go{display:flex;align-items:center;gap:8px}
+.view .go svg{width:8px;height:8px}
+@media (hover:hover){.view:hover img{transform:scale(1.04)}.view .go{opacity:.55;transition:opacity .4s}.view:hover .go{opacity:1}}
+.seq-note{margin:28px var(--gut) 0;color:var(--warm)}
+.credits{position:relative;background:var(--white);padding:clamp(88px,15svh,170px) var(--gut) 0;overflow:hidden}
+.credits .sec{color:var(--warm)}
+.cred{display:grid;gap:36px;align-items:end}
+.designed{margin:0;display:flex;flex-direction:column;gap:14px}
+.designed .mono{color:var(--warm)}
+.designed .who{font-size:clamp(38px,7.4vw,96px);line-height:1;font-weight:300;letter-spacing:.1em}
+.replay{justify-self:start;display:flex;align-items:center;gap:12px;padding:15px 20px;border:1px solid var(--hair);transition:background-color .35s,color .35s}
+.replay svg{width:12px;height:12px}
+@media (hover:hover){.replay:hover{background:var(--char);color:var(--white)}}
+@media (min-width:900px){.cred{grid-template-columns:1fr auto}.replay{justify-self:end}}
+.outro{margin-top:clamp(72px,14svh,160px);padding-bottom:8px}
+.outro .title{font-size:calc((100vw - 2 * var(--gut)) / 3.32)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px var(--gut) calc(22px + env(safe-area-inset-bottom));border-top:1px solid var(--hair);color:var(--warm);background:var(--white);position:relative}
+.foot .brand{color:var(--warm)}
+.foot a{text-decoration:none}
+.js:not(.ready) .title .sl{transform:translateX(var(--dx));opacity:0}
+.js:not(.ready) .title .ghost{opacity:0}
+.js .screen{clip-path:inset(50% 0 50% 0)}
+.js.ready .screen{clip-path:inset(0);transition:clip-path 1.3s var(--ease-io) .5s}
+.js.ready .scan{animation:scan 1.25s var(--ease-io) .05s both}
+@keyframes scan{0%{transform:scaleX(0);opacity:1}46%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+.js:not(.ready) :is(.screen,.title .sl,.title .ghost,.meta,.bar){animation:reveal-failsafe .6s 2.5s forwards}
+@keyframes reveal-failsafe{to{clip-path:inset(0);opacity:1;transform:none}}
+.js .meta,.js .bar,.js .cue{opacity:0;transform:translateY(10px);transition:opacity 1s linear 1.2s,transform 1.2s var(--ease) 1.2s}
+.js .cue{transform:translate(-50%,10px)}
+.js.ready .meta,.js.ready .bar{opacity:1;transform:none}
+.js.ready .cue{opacity:1;transform:translate(-50%,0)}
+.js .statement .w>span{transform:translateY(108%);opacity:0}
+.js .statement.in .w>span{transform:none;opacity:1}
+.js [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity 1s linear calc(var(--i,0) * 90ms),transform 1.3s var(--ease) calc(var(--i,0) * 90ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+.js .outro .sl{transform:translateX(var(--dx));opacity:0}
+.js .outro .ghost{opacity:0}
+.js .outro.in .sl{transform:none;opacity:1}
+.js .outro.in .ghost{opacity:1}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+.hero-inner{transform:none;opacity:1}
+.title .ghost{transform:translate(.05em,-.05em)}
+}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TIRAZ","url":"https://parallax-amr-sliem.vercel.app/","description":"A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.","creator":{"@type":"Person","name":"Amr Selim"},"image":"https://parallax-amr-sliem.vercel.app/og-6befd62a.jpg","video":{"@type":"VideoObject","name":"TIRAZ","description":"A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.","thumbnailUrl":["https://parallax-amr-sliem.vercel.app/media/poster-854.521b86c3.jpg"],"contentUrl":"https://parallax-amr-sliem.vercel.app/media/tiraz-854.e93fff73.mp4","uploadDate":"2026-12-15","duration":"PT5M1.27S","width":854,"height":480}}</script>
+</head>
+<body>
+<section class="hero" id="top" aria-label="TIRAZ — film">
+  <header class="bar">
+    <a class="brand" href="#top" aria-label="TIRAZ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="TIRAZ"><g fill="currentColor"><rect x="2" y="2" width="9" height="12"/><rect x="12" y="2" width="10" height="7"/><rect x="2" y="15" width="9" height="7"/><rect x="14" y="12" width="8" height="10"/></g><rect x="12.3" y="10.3" width="9.4" height="11.4" fill="none" stroke="currentColor" stroke-width=".6"/></svg><span class="mono">TIRAZ</span></a>
+    <span class="bar-r mono" aria-live="off"><i></i><span data-view>VIEW 01</span></span>
+  </header>
+  <div class="hero-inner">
+    <div class="title-wrap">
+      <h1 class="title" aria-label="TIRAZ">
+        <span class="ghost" aria-hidden="true">TIRAZ</span>
+        <span class="solid" aria-hidden="true"><span class="sl">TIRAZ</span><span class="sl">TIRAZ</span><span class="sl">TIRAZ</span></span>
+      </h1>
+    </div>
+    <div class="screen-wrap">
+      <div class="stage-box">
+      <div class="screen">
+        <picture>
+          <source type="image/webp" srcset="/media/poster-854.808e4828.webp 854w" sizes="(max-width:599px) and (max-aspect-ratio:1/1) 125vw, (max-aspect-ratio:1/1) 92vw, 82vw">
+          <img src="/media/poster-854.521b86c3.jpg" srcset="/media/poster-854.521b86c3.jpg 854w" sizes="(max-width:599px) and (max-aspect-ratio:1/1) 125vw, (max-aspect-ratio:1/1) 92vw, 82vw" width="854" height="480" alt="TIRAZ — opening view of the architectural sequence" fetchpriority="high" decoding="async">
+        </picture>
+        <video id="film" muted playsinline loop autoplay preload="auto" disablepictureinpicture disableremoteplayback aria-label="TIRAZ — architectural film, 5 minutes, silent"></video>
+        <noscript><video src="/media/tiraz-854.e93fff73.mp4" muted playsinline loop autoplay controls style="opacity:1"></video></noscript>
+        <span class="feather" aria-hidden="true"></span>
+        <button class="tap mono" type="button" aria-label="Play film"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z" fill="currentColor"/></svg>Play</button>
+      </div>
+      <span class="reg tl"></span><span class="reg tr"></span><span class="reg bl"></span><span class="reg br"></span>
+      <span class="scan" aria-hidden="true"></span>
+      </div>
+      <button class="ctl fs-exit" type="button" aria-label="Exit full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    </div>
+    <div class="meta">
+      <p class="credit"><span class="mono">Designed by</span> <span class="who">AMR SELIM</span></p>
+      <div class="controls">
+        <button class="ctl play" type="button" aria-label="Pause film">
+          <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5v11M11.5 2.5v11" stroke="currentColor" stroke-width="1.4"/></svg>
+          <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2v12l10-6z" fill="currentColor"/></svg>
+        </button>
+        <div class="track" role="slider" tabindex="0" aria-label="Film position" aria-valuemin="0" aria-valuemax="301.27" aria-valuetext="5 minute film">
+          <b style="left:9.46%"></b><b style="left:18.75%"></b><b style="left:50.12%"></b><b style="left:70.97%"></b><span class="fill"></span>
+        </div>
+        <span class="tc mono"><span class="tc-now">00:00</span> / 05:01</span>
+        <button class="ctl fs" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <a class="cue mono" href="#concept">Concept<i></i></a>
+</section>
+
+<main>
+  <section class="concept" id="concept" aria-labelledby="concept-h">
+    <h2 class="sec mono" id="concept-h"><span>01</span><span class="rule"></span><span>Architectural Concept</span></h2>
+    <p class="statement">A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.</p>
+    <div class="concept-body">
+      <span class="sig mono" data-reveal>TIRAZ — DESIGNED BY AMR SELIM</span>
+      <p data-reveal style="--i:1">The project explores the relationship between fragmentation and unity, where individual architectural elements come together to form a cohesive spatial composition. Through movement, changing perspectives, and continuous spatial interaction, the architecture reveals itself as an evolving experience rather than a fixed visual form.</p>
+    </div>
+  </section>
+
+  <section class="sequence" id="sequence" aria-labelledby="seq-h">
+    <h2 class="sec mono" id="seq-h"><span>02</span><span class="rule"></span><span>Sequence</span></h2>
+    <ol class="views">
+      <li data-reveal style="--i:0"><button class="view" type="button" data-t="0.5" aria-label="Play the film from VIEW 01"><span class="frame"><picture><source type="image/webp" srcset="/media/view-01-720.3a7ec25f.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-01-720.370e4e19.jpg" srcset="/media/view-01-720.370e4e19.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 01, east facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 01</span><span class="go">00:00<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
+      <li data-reveal style="--i:1"><button class="view" type="button" data-t="28.5" aria-label="Play the film from VIEW 02"><span class="frame"><picture><source type="image/webp" srcset="/media/view-02-720.c4471272.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-02-720.8487f374.jpg" srcset="/media/view-02-720.8487f374.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 02, north facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 02</span><span class="go">00:28<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
+      <li data-reveal style="--i:2"><button class="view" type="button" data-t="56.5" aria-label="Play the film from VIEW 03"><span class="frame"><picture><source type="image/webp" srcset="/media/view-03-720.67e7be17.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-03-720.f0e0ff47.jpg" srcset="/media/view-03-720.f0e0ff47.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 03, west facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 03</span><span class="go">00:56<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
+      <li data-reveal style="--i:3"><button class="view" type="button" data-t="151" aria-label="Play the film from VIEW 04"><span class="frame"><picture><source type="image/webp" srcset="/media/view-04-720.1067897c.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-04-720.049ea567.jpg" srcset="/media/view-04-720.049ea567.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 04, south facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 04</span><span class="go">02:31<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
+      <li data-reveal style="--i:4"><button class="view" type="button" data-t="213.8" aria-label="Play the film from VIEW 05"><span class="frame"><picture><source type="image/webp" srcset="/media/view-05-720.5674b966.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-05-720.64c70e05.jpg" srcset="/media/view-05-720.64c70e05.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 05, covered spaces" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 05</span><span class="go">03:33<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
+    </ol>
+  </section>
+
+  <section class="credits" aria-labelledby="cred-h">
+    <h2 class="sec mono" id="cred-h"><span>03</span><span class="rule"></span><span>Credits</span></h2>
+    <div class="cred">
+      <p class="designed" data-reveal><span class="mono">Designed by</span> <span class="who">AMR SELIM</span></p>
+      <button class="replay mono" type="button" data-reveal style="--i:1">Replay film<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1.5M1.5 6L6 1.5 10.5 6" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button>
+    </div>
+    <div class="outro" aria-hidden="true">
+      <div class="title"><span class="ghost">TIRAZ</span><span class="solid"><span class="sl">TIRAZ</span><span class="sl">TIRAZ</span><span class="sl">TIRAZ</span></span></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <a class="brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="TIRAZ"><g fill="currentColor"><rect x="2" y="2" width="9" height="12"/><rect x="12" y="2" width="10" height="7"/><rect x="2" y="15" width="9" height="7"/><rect x="14" y="12" width="8" height="10"/></g><rect x="12.3" y="10.3" width="9.4" height="11.4" fill="none" stroke="currentColor" stroke-width=".6"/></svg><span class="mono">TIRAZ</span></a>
+  <span class="mono">DESIGNED BY AMR SELIM</span>
+</footer>
+<script>(() => {
+const d = document, root = d.documentElement, $ = (s, c = d) => c.querySelector(s), $$ = (s, c = d) => [...c.querySelectorAll(s)];
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const hero = $(".hero"), wrap = $(".screen-wrap"), film = $("#film");
+const SOURCES = ["/media/tiraz-854.e93fff73.mp4"], VIEWS = [{"label":"VIEW 01","from":0},{"label":"VIEW 02","from":28.5},{"label":"VIEW 03","from":56.5},{"label":"VIEW 04","from":151},{"label":"VIEW 05","from":213.8}];
+const conn = navigator.connection || {};
+const constrained = conn.saveData || /(^|-)2g$|^3g$/.test(conn.effectiveType || "");
+const need = (wrap.getBoundingClientRect().width || innerWidth) * Math.min(devicePixelRatio || 1, 3);
+const src = !constrained && need > 1400 ? SOURCES[0] : SOURCES[SOURCES.length - 1];
+film.src = src;
+let userPaused = false, hidden = false;
+const play = () => { const p = film.play(); if (p && p.catch) p.catch(() => { if (film.paused) hero.classList.add("needs-tap"); }); };
+const syncPlay = () => { if (userPaused || hidden || d.hidden) { if (!film.paused) film.pause(); } else if (film.paused) play(); };
+film.addEventListener("playing", () => { hero.classList.add("playing", "started"); hero.classList.remove("needs-tap"); });
+film.addEventListener("pause", () => hero.classList.remove("playing"));
+d.addEventListener("visibilitychange", syncPlay);
+play();
+const go = () => { requestAnimationFrame(() => root.classList.add("ready")); setTimeout(() => root.classList.add("ready"), 150); };
+Promise.race([d.fonts ? d.fonts.load('300 64px "Jost"') : Promise.resolve(), new Promise((r) => setTimeout(r, 650))]).then(go, go);
+const btn = $(".ctl.play"), fill = $(".fill"), now = $(".tc-now"), viewLabel = $("[data-view]"), track = $(".track");
+const pad = (n) => String(n).padStart(2, "0");
+const fmt = (t) => `${pad(Math.floor(t / 60))}:${pad(Math.floor(t % 60))}`;
+const viewAt = (t) => { let v = VIEWS[0].label; for (const x of VIEWS) if (t >= x.from) v = x.label; return t > film.duration - 0.25 ? VIEWS[0].label : v; };
+let lastTc = "", lastView = "";
+const draw = () => {
+const dur = film.duration || 7, t = film.currentTime;
+fill.style.transform = `scaleX(${Math.min(1, t / dur)})`;
+const tc = fmt(t); if (tc !== lastTc) now.textContent = lastTc = tc;
+const v = viewAt(t); if (v !== lastView) viewLabel.textContent = lastView = v;
+};
+const loop = () => { draw(); if (!film.paused) requestAnimationFrame(loop); };
+film.addEventListener("play", () => requestAnimationFrame(loop));
+film.addEventListener("seeked", draw);
+btn.addEventListener("click", () => {
+if (film.paused) { userPaused = false; play(); } else { userPaused = true; film.pause(); }
+btn.setAttribute("aria-label", userPaused ? "Play film" : "Pause film");
+});
+$(".tap").addEventListener("click", () => { userPaused = false; play(); });
+const seek = (e) => {
+const r = track.getBoundingClientRect();
+film.currentTime = Math.max(0, Math.min(0.999, (e.clientX - r.left) / r.width)) * (film.duration || 7);
+draw();
+};
+track.addEventListener("pointerdown", (e) => { track.setPointerCapture(e.pointerId); seek(e); track.onpointermove = seek; });
+track.addEventListener("pointerup", () => { track.onpointermove = null; });
+track.addEventListener("keydown", (e) => {
+const step = e.key === "ArrowRight" ? 5 : e.key === "ArrowLeft" ? -5 : 0;
+if (step) { e.preventDefault(); film.currentTime = Math.max(0, Math.min(film.duration - 0.05, film.currentTime + step)); draw(); }
+});
+const fsEl = () => d.fullscreenElement || d.webkitFullscreenElement;
+const toggleFs = () => {
+if (fsEl()) return (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+if (wrap.requestFullscreen) {
+wrap.requestFullscreen({ navigationUI: "hide" }).then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock("landscape").catch(() => {})).catch(() => {});
+} else if (film.webkitEnterFullscreen) film.webkitEnterFullscreen();
+else if (wrap.webkitRequestFullscreen) wrap.webkitRequestFullscreen();
+};
+$(".ctl.fs").addEventListener("click", toggleFs);
+$(".fs-exit").addEventListener("click", toggleFs);
+$(".screen").addEventListener("dblclick", toggleFs);
+film.addEventListener("webkitendfullscreen", () => setTimeout(syncPlay, 60));
+d.addEventListener("keydown", (e) => {
+if (e.target.closest && e.target.closest("button,a,input,[role=slider]")) return;
+if (e.key === "f" || e.key === "F") toggleFs();
+if (e.key === "k" || e.key === "K") btn.click();
+});
+const fit = () => root.classList.toggle("pin", hero.offsetHeight <= innerHeight + 2);
+fit(); addEventListener("resize", fit, { passive: true });
+let ticking = false;
+const onScroll = () => {
+ticking = false;
+const p = Math.max(0, Math.min(1, scrollY / innerHeight));
+if (!RM) hero.style.setProperty("--p", p.toFixed(4));
+const wasHidden = hidden; hidden = p > 0.985; if (hidden !== wasHidden) syncPlay();
+};
+addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+if (!RM && matchMedia("(pointer: fine)").matches) {
+let px = 0, py = 0, raf = 0;
+hero.addEventListener("pointermove", (e) => {
+px = (e.clientX / innerWidth) * 2 - 1; py = (e.clientY / innerHeight) * 2 - 1;
+if (!raf) raf = requestAnimationFrame(() => { raf = 0; hero.style.setProperty("--mx", px.toFixed(3)); hero.style.setProperty("--my", py.toFixed(3)); });
+});
+}
+const st = $(".statement");
+st.innerHTML = st.textContent.trim().split(/\s+/).map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(" ");
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+$$(".statement,[data-reveal],.outro").forEach((el) => io.observe(el));
+const toTop = () => scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
+$$(".view").forEach((b) => b.addEventListener("click", () => { film.currentTime = +b.dataset.t; userPaused = false; play(); draw(); toTop(); }));
+$(".replay").addEventListener("click", () => { film.currentTime = 0; userPaused = false; play(); draw(); toTop(); });
+})();
+</script>
+</body>
+</html>
