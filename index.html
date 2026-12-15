@@ -107,6 +107,15 @@ background:rgba(253,253,253,.82);border:1px solid var(--char);-webkit-backdrop-f
 .credit .who{font-size:13px;font-weight:450;letter-spacing:.3em}
 .credit .mono{color:var(--warm)}
 .controls{display:flex;align-items:center;gap:12px}
+.reel{position:absolute;top:14px;left:14px;z-index:3;display:inline-flex;background:rgba(253,253,253,.88);border:1px solid var(--hair);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.reel button{padding:10px 13px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--warm);transition:background-color .35s,color .35s}
+.screen-wrap:fullscreen .reel{display:none}
+.js .reel{opacity:0;transition:opacity .8s linear 1.5s}
+.js.ready .reel{opacity:1}
+.js:not(.ready) .reel{animation:reveal-failsafe .6s 2.5s forwards}
+.reel button[aria-pressed="true"]{background:var(--char);color:var(--white)}
+@media (hover:hover){.reel button[aria-pressed="false"]:hover{color:var(--char)}}
+.hero[data-reel="tour"] .track b{display:none}
 .ctl{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid var(--hair);transition:background-color .35s,color .35s,border-color .35s}
 .ctl svg{width:14px;height:14px}
 @media (hover:hover){.ctl:hover{background:var(--char);border-color:var(--char);color:var(--white)}}
@@ -124,6 +133,7 @@ background:rgba(253,253,253,.82);border:1px solid var(--char);-webkit-backdrop-f
 .screen{aspect-ratio:1.16}
 .reg.tl,.reg.bl{left:var(--gut)}.reg.tr,.reg.br{right:var(--gut)}
 .reg.tl,.reg.tr{top:-16px}.reg.bl,.reg.br{bottom:-16px}
+.reel{left:var(--gut);top:12px}
 }
 @media (min-aspect-ratio:1/1){
 :root{--bar:64px}
@@ -134,6 +144,8 @@ grid-template-areas:"screen screen" "title meta";gap:clamp(14px,3svh,30px) 48px;
 .title-wrap{grid-area:title;align-self:end;min-width:0}
 .title{font-size:min(7.3vw,12svh)}
 .meta{grid-area:meta;align-self:end;align-items:flex-end;width:min(440px,36vw)}
+.reel{top:18px;left:18px}
+.reel button{padding:11px 15px;font-size:11px}
 .controls{width:100%}
 .cue{display:none}
 }
@@ -351,6 +363,7 @@ figcaption .role{margin-left:auto;color:var(--warm)}
       </div>
       <span class="reg tl"></span><span class="reg tr"></span><span class="reg bl"></span><span class="reg br"></span>
       <span class="scan" aria-hidden="true"></span>
+      <div class="reel" role="group" aria-label="Choose a video"><button class="mono" type="button" data-reel="film" aria-pressed="true">Walkthrough</button><button class="mono" type="button" data-reel="tour" aria-pressed="false">Virtual tour</button></div>
       </div>
       <button class="ctl fs-exit" type="button" aria-label="Exit full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.2"/></svg></button>
     </div>
@@ -364,7 +377,7 @@ figcaption .role{margin-left:auto;color:var(--warm)}
         <div class="track" role="slider" tabindex="0" aria-label="Film position" aria-valuemin="0" aria-valuemax="206.87" aria-valuetext="Three and a half minute film">
           <b style="left:4.11%"></b><b style="left:8.22%"></b><b style="left:26.35%"></b><b style="left:37.46%"></b><span class="fill"></span>
         </div>
-        <span class="tc mono"><span class="tc-now">00:00</span> / 03:26</span>
+        <span class="tc mono"><span class="tc-now">00:00</span> / <span class="tc-dur">03:26</span></span>
         <button class="ctl fs" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
       </div>
     </div>
@@ -569,6 +582,7 @@ figcaption .role{margin-left:auto;color:var(--warm)}
 const d = document, root = d.documentElement, $ = (s, c = d) => c.querySelector(s), $$ = (s, c = d) => [...c.querySelectorAll(s)];
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hero = $(".hero"), wrap = $(".screen-wrap"), film = $("#film");
+const TOUR = "/media/tiraz-tour-1160.0d4968a7.mp4";
 const SOURCES = ["/media/tiraz-1920.e7920a73.mp4", "/media/tiraz-1280.b37968a5.mp4"], VIEWS = [{"label":"VIEW 01","from":0},{"label":"VIEW 02","from":8.5},{"label":"VIEW 03","from":17},{"label":"VIEW 04","from":54.5},{"label":"VIEW 05","from":77.5}];
 const conn = navigator.connection || {};
 const constrained = conn.saveData || /(^|-)2g$|^3g$/.test(conn.effectiveType || "");
@@ -587,7 +601,8 @@ Promise.race([d.fonts ? d.fonts.load('300 64px "Jost"') : Promise.resolve(), new
 const btn = $(".ctl.play"), fill = $(".fill"), now = $(".tc-now"), viewLabel = $("[data-view]"), track = $(".track");
 const pad = (n) => String(n).padStart(2, "0");
 const fmt = (t) => `${pad(Math.floor(t / 60))}:${pad(Math.floor(t % 60))}`;
-const viewAt = (t) => { let v = VIEWS[0].label; for (const x of VIEWS) if (t >= x.from) v = x.label; return t > film.duration - 0.25 ? VIEWS[0].label : v; };
+let reel = "film";
+const viewAt = (t) => { if (reel === "tour") return "VIRTUAL TOUR"; let v = VIEWS[0].label; for (const x of VIEWS) if (t >= x.from) v = x.label; return t > film.duration - 0.25 ? VIEWS[0].label : v; };
 let lastTc = "", lastView = "";
 const draw = () => {
 const dur = film.duration || 7, t = film.currentTime;
@@ -598,6 +613,20 @@ const v = viewAt(t); if (v !== lastView) viewLabel.textContent = lastView = v;
 const loop = () => { draw(); if (!film.paused) requestAnimationFrame(loop); };
 film.addEventListener("play", () => requestAnimationFrame(loop));
 film.addEventListener("seeked", draw);
+const durEl = $(".tc-dur");
+film.addEventListener("loadedmetadata", () => { durEl.textContent = fmt(film.duration); track.setAttribute("aria-valuemax", film.duration.toFixed(2)); track.setAttribute("aria-valuetext", reel === "tour" ? "Virtual tour, one and a half minutes" : "Walkthrough, three and a half minutes"); draw(); });
+const reelBtns = $$(".reel button");
+const setReel = (r, t = 0) => {
+if (r !== reel) {
+reel = r; hero.dataset.reel = r;
+reelBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.reel === r)));
+film.setAttribute("aria-label", r === "tour" ? "TIRAZ — virtual tour, one and a half minutes, silent" : "TIRAZ — architectural film, three and a half minutes, silent");
+film.src = r === "tour" ? TOUR : src;
+if (t) film.addEventListener("loadedmetadata", () => { film.currentTime = t; draw(); }, { once: true });
+} else film.currentTime = t;
+userPaused = false; btn.setAttribute("aria-label", "Pause film"); play(); draw();
+};
+reelBtns.forEach((b) => b.addEventListener("click", () => { if (b.dataset.reel !== reel) setReel(b.dataset.reel); }));
 btn.addEventListener("click", () => {
 if (film.paused) { userPaused = false; play(); } else { userPaused = true; film.pause(); }
 btn.setAttribute("aria-label", userPaused ? "Play film" : "Pause film");
@@ -652,8 +681,8 @@ $$(".statement").forEach((st) => { st.innerHTML = st.textContent.trim().split(/\
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
 $$(".statement,[data-reveal],.outro").forEach((el) => io.observe(el));
 const toTop = () => scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
-$$(".view").forEach((b) => b.addEventListener("click", () => { film.currentTime = +b.dataset.t; userPaused = false; play(); draw(); toTop(); }));
-$(".replay").addEventListener("click", () => { film.currentTime = 0; userPaused = false; play(); draw(); toTop(); });
+$$(".view").forEach((b) => b.addEventListener("click", () => { setReel("film", +b.dataset.t); toTop(); }));
+$(".replay").addEventListener("click", () => { setReel("film", 0); toTop(); });
 // ---- brick wall: wall -> separate -> project -> assemble
 (() => {
   const wall = $(".wall"), stage = $(".stage3d");
