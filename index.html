@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>TIRAZ — Designed by Amr Selim</title>
-<meta name="description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
+<meta name="description" content="TIRAZ, an architectural project in Rashid (Rosetta), Egypt, by Amr Selim. Rashid's Mangor brick wall, where structure and façade are one, is taken apart and reassembled as a composition of overlapping volumes.">
 <link rel="canonical" href="https://tiraz-rho.vercel.app/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Amr Selim">
@@ -13,9 +13,9 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TIRAZ">
 <meta property="og:title" content="TIRAZ — Designed by Amr Selim">
-<meta property="og:description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
+<meta property="og:description" content="TIRAZ, an architectural project in Rashid (Rosetta), Egypt, by Amr Selim. Rashid's Mangor brick wall, where structure and façade are one, is taken apart and reassembled as a composition of overlapping volumes.">
 <meta property="og:url" content="https://tiraz-rho.vercel.app/">
-<meta property="og:image" content="https://tiraz-rho.vercel.app/og-6befd62a.jpg">
+<meta property="og:image" content="https://tiraz-rho.vercel.app/og-9f2c4330.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,8 +26,8 @@
 <meta property="og:video:height" content="480">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TIRAZ — Designed by Amr Selim">
-<meta name="twitter:description" content="A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.">
-<meta name="twitter:image" content="https://tiraz-rho.vercel.app/og-6befd62a.jpg">
+<meta name="twitter:description" content="TIRAZ, an architectural project in Rashid (Rosetta), Egypt, by Amr Selim. Rashid's Mangor brick wall, where structure and façade are one, is taken apart and reassembled as a composition of overlapping volumes.">
+<meta name="twitter:image" content="https://tiraz-rho.vercel.app/og-9f2c4330.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -202,12 +202,120 @@ overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);sc
 .js .outro .ghost{opacity:0}
 .js .outro.in .sl{transform:none;opacity:1}
 .js .outro.in .ghost{opacity:1}
+/* ---- project sections ---- */
+.blk{position:relative;padding:clamp(88px,15svh,170px) var(--gut);background:var(--white)}
+.blk .sec,.proc .sec{color:var(--warm)}
+.lede{margin:0;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(44px,8vw,112px);line-height:.98;letter-spacing:-.015em;color:var(--char)}
+.lede span{color:var(--warm-l)}
+.kick{color:var(--warm);margin:0 0 22px}
+.cols{display:grid;gap:clamp(36px,6vw,80px)}
+.prose p{margin:0 0 1.1em;max-width:34em;font-size:clamp(16px,1.15vw,18.5px);line-height:1.78;color:#4f4a44}
+.facts{margin:0;border-top:1px solid var(--hair)}
+.facts div{display:grid;grid-template-columns:minmax(7.5em,32%) 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.facts dt{color:var(--warm)}
+.facts dd{margin:0;font-size:15.5px;line-height:1.5}
+@media (min-width:900px){.cols{grid-template-columns:repeat(12,minmax(0,1fr))}.cols>:first-child{grid-column:1/7}.cols>:last-child{grid-column:8/13}}
+/* site */
+.place{display:grid;gap:16px;margin-bottom:clamp(44px,8svh,96px)}
+.place .mono{color:var(--warm)}
+.site-fig{margin:clamp(56px,9svh,110px) 0 0;display:grid;gap:22px;align-items:end}
+.site-fig img{width:100%;max-width:640px;height:auto;filter:grayscale(.15) contrast(1.02);box-shadow:0 0 0 1px var(--hair)}
+.site-fig .mono{color:var(--warm);margin:0 0 16px}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:14.5px}
+.legend li{display:flex;align-items:center;gap:14px}
+.legend svg{width:40px;height:10px;flex:none;overflow:visible}
+@media (min-width:900px){.site-fig{grid-template-columns:repeat(12,minmax(0,1fr))}.site-fig img{grid-column:1/8}.site-fig figcaption{grid-column:9/13}}
+/* phenomenon */
+.phen{background:var(--paper)}
+.phen .quote{margin:26px 0 30px;font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,36px);line-height:1.2;color:#a3271f;max-width:17em}
+.chips{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:8px 12px;border:1px solid var(--hair);color:var(--char)}
+.cat{margin-top:clamp(64px,10svh,120px)}
+.cat-row{list-style:none;margin:0 calc(-1 * var(--gut));padding:0 var(--gut) 6px;display:grid;grid-auto-flow:column;grid-auto-columns:min(44vw,220px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:none}
+.cat-row::-webkit-scrollbar{display:none}
+.cat-row li{scroll-snap-align:start}
+.cat-row img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+@media (min-width:900px){.cat-row{margin:0;padding:0;grid-auto-flow:row;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible}}
+/* process: brick wall */
+.proc{position:relative;background:var(--white);padding:clamp(88px,15svh,170px) 0 clamp(72px,12svh,140px)}
+.proc-head{padding:0 var(--gut)}
+.proc-body{position:relative;display:grid}
+.stage3d{position:sticky;top:0;height:46svh;z-index:1;background:var(--white);container-type:size;perspective:1600px;perspective-origin:50% 40%;overflow:hidden;border-bottom:1px solid var(--hair)}
+.wall{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transition:transform 1.6s var(--ease)}
+.wall[data-step="2"]{transform:rotateX(-16deg) rotateY(-30deg)}
+.wall[data-step="3"]{transform:rotateX(-13deg) rotateY(-38deg) scale(.92)}
+.b{position:absolute;left:0;top:0;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:var(--t0);transition:transform 1.5s var(--ease) var(--dl,0s)}
+.b>i{position:absolute;display:block;backface-visibility:hidden}
+.b .f{inset:0;background:var(--c)}
+.b .s{left:100%;top:0;height:100%;width:var(--d,6px);background:var(--cs);transform-origin:0 0;transform:rotateY(90deg);transition:width 1.5s var(--ease) var(--dl,0s)}
+.b .t{left:0;top:0;width:100%;height:var(--d,6px);background:var(--ct);transform-origin:0 0;transform:rotateX(90deg);transition:height 1.5s var(--ease) var(--dl,0s)}
+.b.rd{--c:#8f2b21;--cs:#5d1912;--ct:#b0473a}
+.b.bk{--c:#2a2826;--cs:#161514;--ct:#4a4744}
+.wall[data-step="1"] .b{transform:var(--t1)}
+.wall[data-step="2"] .b{transform:var(--t2);--d:var(--d2)}
+.wall[data-step="3"] .b{transform:var(--t3);--d:var(--d3)}
+.stage-lbl{position:absolute;left:var(--gut);bottom:16px;margin:0;color:var(--warm)}
+.steps{list-style:none;margin:0;padding:0 var(--gut)}
+.step{min-height:84svh;display:flex;align-items:center;padding:8svh 0}
+.step>div{max-width:30em;background:var(--white)}
+.step .mono{color:#a3271f;margin:0 0 14px}
+.step h3{margin:0 0 14px;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(30px,3.6vw,52px);line-height:1.04}
+.step p:not(.mono){margin:0;color:#4f4a44;line-height:1.75}
+.step img{display:block;margin-top:22px;max-width:min(100%,300px);height:auto;mix-blend-mode:multiply}
+.step picture img{max-width:100%;mix-blend-mode:normal;box-shadow:0 0 0 1px var(--hair)}
+@media (min-width:900px){
+.proc-body{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.stage3d{grid-column:1;grid-row:1;height:100svh;border:0}
+.steps{grid-column:2;grid-row:1;padding:0 var(--gut) 0 0}
+.step{min-height:100svh}
+}
+.trials{padding:clamp(48px,9svh,110px) var(--gut) 0}
+.trials-grid{display:grid;gap:22px;align-items:end}
+.trial-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trial-row img{width:100%;aspect-ratio:108/100;object-fit:cover;display:block}
+.trial-sketch{width:100%;max-width:520px;height:auto;mix-blend-mode:multiply}
+@media (min-width:900px){.trials-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}.trial-row{grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* program */
+.prog{background:var(--char);color:var(--paper)}
+.prog .sec{color:var(--beige-d)}
+.prog .statement{max-width:13em}
+.prog .prose p{color:var(--warm-l)}
+.prog-cols{margin-top:clamp(48px,9svh,104px)}
+.prog-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(244,241,236,.16)}
+.prog-list li{display:grid;grid-template-columns:3.2em 1fr;gap:6px 14px;padding:20px 0;border-bottom:1px solid rgba(244,241,236,.16)}
+.prog-list .mono{color:var(--beige-d);padding-top:.7em}
+.prog-list b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(28px,3vw,42px);line-height:1.1}
+.prog-list small{grid-column:2;color:var(--warm-l);font-size:15px;line-height:1.6}
+/* elevations */
+.sides-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 40px;margin-bottom:clamp(40px,7svh,80px)}
+.mode{display:inline-flex;border:1px solid var(--hair)}
+.mode button{padding:12px 16px;color:var(--warm);transition:background-color .35s,color .35s}
+.mode button[aria-pressed="true"]{background:var(--char);color:var(--white)}
+[data-panel][hidden]{display:none}
+.elev-list,.persp-grid{list-style:none;margin:0;padding:0;display:grid;gap:clamp(28px,5svh,56px)}
+.elev figure,.persp-grid figure{margin:0}
+figcaption .k{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--char);font:400 13px/1 var(--mono)}
+.elev figcaption,.persp-grid figcaption{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.persp-grid figcaption{margin:14px 0 0}
+figcaption .role{margin-left:auto;color:var(--warm)}
+.shot{position:relative;display:block;background:#fbfbfb;box-shadow:0 0 0 1px var(--hair)}
+.elev .shot{padding-bottom:30px}
+.shot img{width:100%;height:auto;display:block}
+.scale{position:absolute;left:3%;bottom:12px;width:13.85%;height:16px;color:var(--warm)}
+.scale i{position:absolute;left:0;right:0;top:0;height:5px;border:1px solid var(--char);background:linear-gradient(90deg,var(--char) 50%,transparent 50%)}
+.scale b{position:absolute;top:10px;font-weight:400;font-size:9.5px;letter-spacing:.08em;transform:translateX(-50%)}
+.scale b:nth-of-type(1){left:0}.scale b:nth-of-type(2){left:50%}.scale b:nth-of-type(3){left:100%;white-space:nowrap}
+@media (min-width:900px){.elev figure{display:grid;grid-template-columns:minmax(150px,13%) 1fr;gap:28px;align-items:center}
+.elev figcaption{flex-direction:column;align-items:flex-start;gap:10px;margin:0}.elev figcaption .role{margin-left:0}
+.persp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,44px)}}
+.cred-l{display:grid;gap:18px}
+.course{margin:0;color:var(--warm)}
 @media (prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
 .hero-inner{transform:none;opacity:1}
 .title .ghost{transform:translate(.05em,-.05em)}
 }</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TIRAZ","url":"https://tiraz-rho.vercel.app/","description":"A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.","creator":{"@type":"Person","name":"Amr Selim"},"image":"https://tiraz-rho.vercel.app/og-6befd62a.jpg","video":{"@type":"VideoObject","name":"TIRAZ","description":"A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.","thumbnailUrl":["https://tiraz-rho.vercel.app/media/poster-854.521b86c3.jpg"],"contentUrl":"https://tiraz-rho.vercel.app/media/tiraz-854.e93fff73.mp4","uploadDate":"2026-12-15","duration":"PT5M1.27S","width":854,"height":480}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TIRAZ","url":"https://tiraz-rho.vercel.app/","description":"TIRAZ, an architectural project in Rashid (Rosetta), Egypt, by Amr Selim. Rashid's Mangor brick wall, where structure and façade are one, is taken apart and reassembled as a composition of overlapping volumes.","creator":{"@type":"Person","name":"Amr Selim"},"image":"https://tiraz-rho.vercel.app/og-9f2c4330.jpg","video":{"@type":"VideoObject","name":"TIRAZ","description":"TIRAZ, an architectural project in Rashid (Rosetta), Egypt, by Amr Selim. Rashid's Mangor brick wall, where structure and façade are one, is taken apart and reassembled as a composition of overlapping volumes.","thumbnailUrl":["https://tiraz-rho.vercel.app/media/poster-854.521b86c3.jpg"],"contentUrl":"https://tiraz-rho.vercel.app/media/tiraz-854.e93fff73.mp4","uploadDate":"2026-12-15","duration":"PT5M1.27S","width":854,"height":480}}</script>
 </head>
 <body>
 <section class="hero" id="top" aria-label="TIRAZ — film">
@@ -260,15 +368,161 @@ overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);sc
 <main>
   <section class="concept" id="concept" aria-labelledby="concept-h">
     <h2 class="sec mono" id="concept-h"><span>01</span><span class="rule"></span><span>Architectural Concept</span></h2>
-    <p class="statement">A fragmented architectural composition perceived as a unified whole, continuously reinterpreted through movement, perspective, and spatial experience.</p>
+    <p class="statement">A brick wall from Rashid, taken apart and rebuilt as a building.</p>
     <div class="concept-body">
       <span class="sig mono" data-reveal>TIRAZ — DESIGNED BY AMR SELIM</span>
-      <p data-reveal style="--i:1">The project explores the relationship between fragmentation and unity, where individual architectural elements come together to form a cohesive spatial composition. Through movement, changing perspectives, and continuous spatial interaction, the architecture reveals itself as an evolving experience rather than a fixed visual form.</p>
+      <p data-reveal style="--i:1">TIRAZ starts from the Mangor brickwork of Rashid, where the load-bearing wall and the decorative façade are one and the same. The design separates that wall into its individual bricks, gives each one depth, then assembles and overlaps the volumes into a single architectural form: varying heights, depths and spatial connections that keep the identity of the original phenomenon.</p>
     </div>
   </section>
 
+  <section class="blk site" id="site" aria-labelledby="site-h">
+    <h2 class="sec mono" id="site-h"><span>02</span><span class="rule"></span><span>Site</span></h2>
+    <div class="place" data-reveal>
+      <p class="lede">Rashid <span>(Rosetta)</span></p>
+      <p class="mono">Beheira Governorate · Egypt</p>
+    </div>
+    <div class="cols">
+      <div class="prose" data-reveal>
+        <p>Site B sits in the city of Rashid, near the Rashid Branch of the Nile and the Mediterranean coast.</p>
+        <p>About 65 km to the west lies Alexandria, known for its Mediterranean coastline, historic landmarks, cultural heritage and waterfront. That proximity ties the site to a major regional urban and tourism centre.</p>
+      </div>
+      <dl class="facts" data-reveal style="--i:1">
+        <div><dt class="mono">Site</dt><dd>Site B</dd></div>
+        <div><dt class="mono">City</dt><dd>Rashid (Rosetta)</dd></div>
+        <div><dt class="mono">Region</dt><dd>Beheira Governorate, Egypt</dd></div>
+        <div><dt class="mono">Water</dt><dd>Rashid Branch of the Nile · Mediterranean coast</dd></div>
+        <div><dt class="mono">Alexandria</dt><dd>≈ 65 km west</dd></div>
+      </dl>
+    </div>
+    <figure class="site-fig" data-reveal>
+      <img src="/media/site-map.5b1f7611.jpg" width="462" height="332" alt="Site analysis map: the site, its approaches, the prevailing wind and the main views" loading="lazy" decoding="async">
+      <figcaption>
+        <p class="mono">Urban readings</p>
+        <ul class="legend">
+          <li><svg viewBox="0 0 40 10" aria-hidden="true"><path d="M2 5h32M28 1l6 4-6 4" fill="none" stroke="#4a6fa5" stroke-width="1.6"/></svg>Approach</li>
+          <li><svg viewBox="0 0 40 10" aria-hidden="true"><path d="M2 5c3-4 5 4 8 0s5 4 8 0 5 4 8 0M30 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Prevailing wind</li>
+          <li><svg viewBox="0 0 40 10" aria-hidden="true"><path d="M2 5h32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M29 1l6 4-6 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Views</li>
+          <li><svg viewBox="0 0 40 10" aria-hidden="true"><rect x="2" y="1" width="34" height="8" fill="none" stroke="#a3271f" stroke-width="1.3" stroke-dasharray="4 2.5"/></svg>Site B</li>
+        </ul>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="blk phen" id="phenomenon" aria-labelledby="phen-h">
+    <h2 class="sec mono" id="phen-h"><span>03</span><span class="rule"></span><span>Phenomenon</span></h2>
+    <div class="cols">
+      <div class="phen-txt">
+        <p class="lede" data-reveal>Mangor bricks</p>
+        <p class="quote" data-reveal style="--i:1">Where the load-bearing wall and the decorative façade become one.</p>
+        <div class="prose" data-reveal style="--i:2">
+          <p>Rashid's brickwork works through a strict, rhythmic alternation of miniature red and black bricks framed by heavy white mortar joints. The technique lightened multi-storey buildings standing on soft coastal soil, and turned their walls into a moving tapestry of light and shadow.</p>
+        </div>
+      </div>
+      <div class="phen-map">
+        <p class="mono kick" data-reveal>Mapping the brick</p>
+        <dl class="facts" data-reveal style="--i:1">
+          <div><dt class="mono">Colour</dt><dd>Polychrome: red and black</dd></div>
+          <div><dt class="mono">Size</dt><dd>L 15–20 · W 7–10 · T 3–5 cm</dd></div>
+          <div><dt class="mono">Mortar</dt><dd>The specialised “Makhshab” pattern</dd></div>
+          <div><dt class="mono">Bond</dt><dd>Herringbone and chevron (zig-zag)</dd></div>
+        </dl>
+        <ul class="chips mono" data-reveal style="--i:2"><li>Repetition</li><li>Same scale</li><li>Geometric shape</li><li>Stability</li></ul>
+      </div>
+    </div>
+    <div class="cat">
+      <p class="mono kick" data-reveal>Bricks catalogue · Rashid</p>
+      <ul class="cat-row"><li data-reveal style="--i:0"><img src="/media/brick-1.20eb8e1a.jpg" width="196" height="196" alt="Rashid brickwork, photograph 1" loading="lazy" decoding="async"></li><li data-reveal style="--i:1"><img src="/media/brick-2.5fe6bd60.jpg" width="196" height="196" alt="Rashid brickwork, photograph 2" loading="lazy" decoding="async"></li><li data-reveal style="--i:2"><img src="/media/brick-3.b670eefc.jpg" width="196" height="196" alt="Rashid brickwork, photograph 3" loading="lazy" decoding="async"></li><li data-reveal style="--i:3"><img src="/media/brick-4.291b31eb.jpg" width="196" height="196" alt="Rashid brickwork, photograph 4" loading="lazy" decoding="async"></li><li data-reveal style="--i:4"><img src="/media/brick-5.03245ecc.jpg" width="196" height="196" alt="Rashid brickwork, photograph 5" loading="lazy" decoding="async"></li><li data-reveal style="--i:5"><img src="/media/brick-6.75ae639a.jpg" width="196" height="196" alt="Rashid brickwork, photograph 6" loading="lazy" decoding="async"></li></ul>
+    </div>
+  </section>
+
+  <section class="proc" id="process" aria-labelledby="proc-h">
+    <div class="proc-head">
+      <h2 class="sec mono" id="proc-h"><span>04</span><span class="rule"></span><span>From brick to building</span></h2>
+    </div>
+    <div class="proc-body">
+      <div class="stage3d" aria-hidden="true">
+        <div class="wall" data-step="0"></div>
+        <p class="stage-lbl mono"><span data-stage-n>01</span> / 04 · <span data-stage-t>Wall</span></p>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="0"><div><p class="mono">01 · Wall</p><h3>One wall, structure and ornament.</h3><p>Red and black bricks in a strict rhythm, held in place by thick white mortar. Bearing the load and making the façade are the same act.</p></div></li>
+        <li class="step" data-s="1"><div><p class="mono">02 · Separate</p><h3>Take the wall apart.</h3><p>Identifying and separating the individual rectangular elements to understand their proportions, arrangement and spatial relationships.</p><img src="/media/sketch-separate.c54e38d0.jpg" width="203" height="146" alt="Sketch: the bricks pulled apart into separate rectangles" loading="lazy" decoding="async"></div></li>
+        <li class="step" data-s="2"><div><p class="mono">03 · Project</p><h3>Give every brick depth.</h3><p>Introducing depth and projecting surfaces turns the flat elements into three-dimensional volumes.</p><img src="/media/sketch-depth.0682967b.jpg" width="222" height="146" alt="Sketch: the rectangles extruded into volumes" loading="lazy" decoding="async"></div></li>
+        <li class="step" data-s="3"><div><p class="mono">04 · Assemble</p><h3>Build with the pieces.</h3><p>The volumes are assembled and overlapped into one architectural form, with varying heights, depths and spatial connections, while the identity of the original phenomenon stays legible.</p><picture><source type="image/webp" srcset="/media/cluster-1000.89365602.webp" sizes="(min-width:900px) 34vw, 86vw"><img src="/media/cluster-1000.1989f0f2.jpg" sizes="(min-width:900px) 34vw, 86vw" width="1000" height="643" alt="TIRAZ, the assembled volumes of the building" loading="lazy" decoding="async"></picture></div></li>
+      </ol>
+    </div>
+    <div class="trials">
+      <p class="mono kick" data-reveal>Trials and iterations</p>
+      <div class="trials-grid">
+        <ul class="trial-row" data-reveal><li><img src="/media/trial-1.9d304c3d.jpg" width="108" height="100" alt="Study model 1" loading="lazy" decoding="async"></li><li><img src="/media/trial-2.907c4f00.jpg" width="108" height="100" alt="Study model 2" loading="lazy" decoding="async"></li><li><img src="/media/trial-3.5d032ca4.jpg" width="108" height="100" alt="Study model 3" loading="lazy" decoding="async"></li><li><img src="/media/trial-4.9221c972.jpg" width="108" height="100" alt="Study model 4" loading="lazy" decoding="async"></li><li><img src="/media/trial-5.7436059e.jpg" width="108" height="100" alt="Study model 5" loading="lazy" decoding="async"></li><li><img src="/media/trial-6.c466366e.jpg" width="108" height="100" alt="Study model 6" loading="lazy" decoding="async"></li></ul>
+        <img class="trial-sketch" data-reveal style="--i:1" src="/media/sketch-assemble.dfc84ffd.jpg" width="428" height="242" alt="Sketch: the overlapped volumes assembled into the building" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="blk prog" id="program" aria-labelledby="prog-h">
+    <h2 class="sec mono" id="prog-h"><span>05</span><span class="rule"></span><span>Logic and program</span></h2>
+    <p class="statement">The mortar joints become the paths through the building.</p>
+    <div class="cols prog-cols">
+      <div class="prose" data-reveal>
+        <p>The mortar effect, and the idea of combining masses, is translated into the site's circulation network: interconnected pathways that guide movement through the building. In section, the masses are manipulated the same way the mortar holds the bricks.</p>
+      </div>
+      <ol class="prog-list">
+        <li data-reveal><span class="mono">01</span><b>Exhibition</b></li>
+        <li data-reveal style="--i:1"><span class="mono">02</span><b>Workshops with souk</b><small>From the street, through the souk and workshops, out to the plaza.</small></li>
+        <li data-reveal style="--i:2"><span class="mono">03</span><b>Community hub</b></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blk sides" id="elevations" aria-labelledby="sides-h">
+    <h2 class="sec mono" id="sides-h"><span>06</span><span class="rule"></span><span>Elevations</span></h2>
+    <div class="sides-head" data-reveal>
+      <p class="lede">Four sides, one scale.</p>
+      <div class="mode mono" role="group" aria-label="Show the sides as">
+        <button type="button" data-mode="elev" aria-pressed="true">Elevations</button><button type="button" data-mode="persp" aria-pressed="false">Eye level</button>
+      </div>
+    </div>
+    <ol class="elev-list" data-panel="elev">
+      <li class="elev" data-reveal><figure>
+        <figcaption><span class="k">E</span><span class="mono">East elevation</span><span class="mono role">Front</span></figcaption>
+        <a class="shot" href="/media/elev-E-2600.49fe9128.webp" target="_blank" rel="noopener" aria-label="Open the east elevation full size"><picture><source type="image/webp" srcset="/media/elev-E-1300.f9c886c8.webp 1300w, /media/elev-E-2600.49fe9128.webp 2600w" sizes="(min-width:900px) 80vw, 100vw"><img src="/media/elev-E-1300.20b855bb.jpg" sizes="(min-width:900px) 80vw, 100vw" width="1300" height="450" alt="TIRAZ, east elevation (front)" loading="lazy" decoding="async"></picture><span class="scale mono" aria-hidden="true"><i></i><b>0</b><b>5</b><b>10 m</b></span></a>
+      </figure></li>
+      <li class="elev" data-reveal><figure>
+        <figcaption><span class="k">N</span><span class="mono">North elevation</span><span class="mono role">Right side</span></figcaption>
+        <a class="shot" href="/media/elev-N-2600.e912838c.webp" target="_blank" rel="noopener" aria-label="Open the north elevation full size"><picture><source type="image/webp" srcset="/media/elev-N-1300.ec34988b.webp 1300w, /media/elev-N-2600.e912838c.webp 2600w" sizes="(min-width:900px) 80vw, 100vw"><img src="/media/elev-N-1300.e956b72e.jpg" sizes="(min-width:900px) 80vw, 100vw" width="1300" height="450" alt="TIRAZ, north elevation (right side)" loading="lazy" decoding="async"></picture><span class="scale mono" aria-hidden="true"><i></i><b>0</b><b>5</b><b>10 m</b></span></a>
+      </figure></li>
+      <li class="elev" data-reveal><figure>
+        <figcaption><span class="k">W</span><span class="mono">West elevation</span><span class="mono role">Rear</span></figcaption>
+        <a class="shot" href="/media/elev-W-2600.02e28d3a.webp" target="_blank" rel="noopener" aria-label="Open the west elevation full size"><picture><source type="image/webp" srcset="/media/elev-W-1300.bc1252e2.webp 1300w, /media/elev-W-2600.02e28d3a.webp 2600w" sizes="(min-width:900px) 80vw, 100vw"><img src="/media/elev-W-1300.758a7911.jpg" sizes="(min-width:900px) 80vw, 100vw" width="1300" height="450" alt="TIRAZ, west elevation (rear)" loading="lazy" decoding="async"></picture><span class="scale mono" aria-hidden="true"><i></i><b>0</b><b>5</b><b>10 m</b></span></a>
+      </figure></li>
+      <li class="elev" data-reveal><figure>
+        <figcaption><span class="k">S</span><span class="mono">South elevation</span><span class="mono role">Left side</span></figcaption>
+        <a class="shot" href="/media/elev-S-2600.91531981.webp" target="_blank" rel="noopener" aria-label="Open the south elevation full size"><picture><source type="image/webp" srcset="/media/elev-S-1300.12422ee2.webp 1300w, /media/elev-S-2600.91531981.webp 2600w" sizes="(min-width:900px) 80vw, 100vw"><img src="/media/elev-S-1300.81f7464a.jpg" sizes="(min-width:900px) 80vw, 100vw" width="1300" height="450" alt="TIRAZ, south elevation (left side)" loading="lazy" decoding="async"></picture><span class="scale mono" aria-hidden="true"><i></i><b>0</b><b>5</b><b>10 m</b></span></a>
+      </figure></li>
+    </ol>
+    <ol class="persp-grid" data-panel="persp" hidden>
+      <li><figure>
+        <a class="shot" href="/media/persp-E-1600.4f8260fc.webp" target="_blank" rel="noopener" aria-label="Open the east view full size"><picture><source type="image/webp" srcset="/media/persp-E-800.a572a039.webp 800w, /media/persp-E-1600.4f8260fc.webp 1600w" sizes="(min-width:900px) 46vw, 100vw"><img src="/media/persp-E-800.c272cddd.jpg" sizes="(min-width:900px) 46vw, 100vw" width="800" height="500" alt="TIRAZ seen from the east (front), eye level" loading="lazy" decoding="async"></picture></a>
+        <figcaption><span class="k">E</span><span class="mono">From the east</span><span class="mono role">Front</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot" href="/media/persp-N-1600.f270ce95.webp" target="_blank" rel="noopener" aria-label="Open the north view full size"><picture><source type="image/webp" srcset="/media/persp-N-800.8b116c6e.webp 800w, /media/persp-N-1600.f270ce95.webp 1600w" sizes="(min-width:900px) 46vw, 100vw"><img src="/media/persp-N-800.f3c46efe.jpg" sizes="(min-width:900px) 46vw, 100vw" width="800" height="500" alt="TIRAZ seen from the north (right side), eye level" loading="lazy" decoding="async"></picture></a>
+        <figcaption><span class="k">N</span><span class="mono">From the north</span><span class="mono role">Right side</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot" href="/media/persp-W-1600.351175ce.webp" target="_blank" rel="noopener" aria-label="Open the west view full size"><picture><source type="image/webp" srcset="/media/persp-W-800.aa81bbec.webp 800w, /media/persp-W-1600.351175ce.webp 1600w" sizes="(min-width:900px) 46vw, 100vw"><img src="/media/persp-W-800.9d1c56dc.jpg" sizes="(min-width:900px) 46vw, 100vw" width="800" height="500" alt="TIRAZ seen from the west (rear), eye level" loading="lazy" decoding="async"></picture></a>
+        <figcaption><span class="k">W</span><span class="mono">From the west</span><span class="mono role">Rear</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot" href="/media/persp-S-1600.3b784d16.webp" target="_blank" rel="noopener" aria-label="Open the south view full size"><picture><source type="image/webp" srcset="/media/persp-S-800.8ddb9022.webp 800w, /media/persp-S-1600.3b784d16.webp 1600w" sizes="(min-width:900px) 46vw, 100vw"><img src="/media/persp-S-800.5f285c92.jpg" sizes="(min-width:900px) 46vw, 100vw" width="800" height="500" alt="TIRAZ seen from the south (left side), eye level" loading="lazy" decoding="async"></picture></a>
+        <figcaption><span class="k">S</span><span class="mono">From the south</span><span class="mono role">Left side</span></figcaption>
+      </figure></li>
+    </ol>
+  </section>
+
   <section class="sequence" id="sequence" aria-labelledby="seq-h">
-    <h2 class="sec mono" id="seq-h"><span>02</span><span class="rule"></span><span>Sequence</span></h2>
+    <h2 class="sec mono" id="seq-h"><span>07</span><span class="rule"></span><span>Sequence</span></h2>
     <ol class="views">
       <li data-reveal style="--i:0"><button class="view" type="button" data-t="0.5" aria-label="Play the film from VIEW 01"><span class="frame"><picture><source type="image/webp" srcset="/media/view-01-720.3a7ec25f.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-01-720.370e4e19.jpg" srcset="/media/view-01-720.370e4e19.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 01, east facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 01</span><span class="go">00:00<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
       <li data-reveal style="--i:1"><button class="view" type="button" data-t="28.5" aria-label="Play the film from VIEW 02"><span class="frame"><picture><source type="image/webp" srcset="/media/view-02-720.c4471272.webp 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)"><img src="/media/view-02-720.8487f374.jpg" srcset="/media/view-02-720.8487f374.jpg 720w" sizes="(min-width:900px) 19vw, min(78vw,440px)" width="720" height="405" alt="TIRAZ — VIEW 02, north facade" loading="lazy" decoding="async"></picture></span><span class="cap mono"><span>VIEW 02</span><span class="go">00:28<svg viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0v8l7-4z" fill="currentColor"/></svg></span></span></button></li>
@@ -279,9 +533,9 @@ overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);sc
   </section>
 
   <section class="credits" aria-labelledby="cred-h">
-    <h2 class="sec mono" id="cred-h"><span>03</span><span class="rule"></span><span>Credits</span></h2>
+    <h2 class="sec mono" id="cred-h"><span>08</span><span class="rule"></span><span>Credits</span></h2>
     <div class="cred">
-      <p class="designed" data-reveal><span class="mono">Designed by</span> <span class="who">AMR SELIM</span></p>
+      <div class="cred-l"><p class="designed" data-reveal><span class="mono">Designed by</span> <span class="who">AMR SELIM</span></p><p class="course mono" data-reveal style="--i:1">Architectural Design Two · EAR3113 · Fall 2026/2027</p></div>
       <button class="replay mono" type="button" data-reveal style="--i:1">Replay film<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1.5M1.5 6L6 1.5 10.5 6" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button>
     </div>
     <div class="outro" aria-hidden="true">
@@ -376,13 +630,58 @@ px = (e.clientX / innerWidth) * 2 - 1; py = (e.clientY / innerHeight) * 2 - 1;
 if (!raf) raf = requestAnimationFrame(() => { raf = 0; hero.style.setProperty("--mx", px.toFixed(3)); hero.style.setProperty("--my", py.toFixed(3)); });
 });
 }
-const st = $(".statement");
-st.innerHTML = st.textContent.trim().split(/\s+/).map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(" ");
+$$(".statement").forEach((st) => { st.innerHTML = st.textContent.trim().split(/\s+/).map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(" "); });
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
 $$(".statement,[data-reveal],.outro").forEach((el) => io.observe(el));
 const toTop = () => scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
 $$(".view").forEach((b) => b.addEventListener("click", () => { film.currentTime = +b.dataset.t; userPaused = false; play(); draw(); toTop(); }));
 $(".replay").addEventListener("click", () => { film.currentTime = 0; userPaused = false; play(); draw(); toTop(); });
+// ---- brick wall: wall -> separate -> project -> assemble
+(() => {
+  const wall = $(".wall"), stage = $(".stage3d");
+  if (!wall) return;
+  let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const R = (a, b) => a + (b - a) * rnd();
+  const ROWS = 7, COLS = 8, bricks = [];
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+    const el = d.createElement("div");
+    el.className = "b " + (rnd() < 0.34 ? "rd" : "bk");
+    el.innerHTML = '<i class="f"></i><i class="s"></i><i class="t"></i>';
+    wall.appendChild(el);
+    bricks.push({ el, r, c, j: [R(-1, 1), R(-1, 1), R(.72, 1.35), R(0, 1), R(.5, 1.9), R(-1, 1), R(-1, 1), R(-1, 1), R(1.1, 2.3), R(.9, 2.4)] });
+  }
+  const layout = () => {
+    const W = stage.clientWidth, H = stage.clientHeight;
+    const bw = Math.min(W * 0.6 / (COLS + 0.5 + COLS * 0.12), H * 0.62 / (ROWS * 0.38 + (ROWS - 1) * 0.12 * 0.38 * 2.2));
+    const bh = bw * 0.38, g = bw * 0.1;
+    const ww = (COLS + 0.5) * bw + (COLS - 1) * g, wh = ROWS * bh + (ROWS - 1) * g;
+    for (const b of bricks) {
+      const { r, c, j } = b, st = b.el.style;
+      const x = -ww / 2 + c * (bw + g) + (r % 2 ? (bw + g) / 2 : 0), y = -wh / 2 + r * (bh + g);
+      const cx = x + bw / 2, cy = y + bh / 2;
+      const sx = cx * 0.22 + j[0] * bw * 0.14, sy = cy * 0.7 + j[1] * bh * 0.5;
+      st.setProperty("--w", bw + "px"); st.setProperty("--h", bh + "px"); st.setProperty("--d", bh * 0.55 + "px");
+      st.setProperty("--dl", ((r * COLS + c) % 9) * 0.025 + "s");
+      st.setProperty("--t0", `translate3d(${x}px,${y}px,0)`);
+      st.setProperty("--t1", `translate3d(${x + sx}px,${y + sy}px,0) scale(${j[2]})`);
+      st.setProperty("--t2", `translate3d(${x + sx}px,${y + sy}px,${j[3] * bw * 1.4}px) scale(${j[2]})`);
+      st.setProperty("--d2", bw * j[4] * 0.55 + "px");
+      st.setProperty("--t3", `translate3d(${j[5] * ww * 0.34}px,${j[6] * wh * 0.55 - bh * 1.5}px,${j[7] * bw * 0.9}px) scale(${j[8] * 0.8},${j[8] * 1.9})`);
+      st.setProperty("--d3", bw * j[9] * 0.5 + "px");
+    }
+  };
+  layout(); addEventListener("resize", layout, { passive: true });
+  const names = ["Wall", "Separate", "Project", "Assemble"], n = $("[data-stage-n]"), t = $("[data-stage-t]");
+  const set = (i) => { wall.dataset.step = i; n.textContent = "0" + (+i + 1); t.textContent = names[i]; };
+  const wide = matchMedia("(min-width:900px)").matches;
+  const so = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) set(e.target.dataset.s); }), { rootMargin: wide ? "-48% 0px -48% 0px" : "-74% 0px -25% 0px" });
+  $$(".step").forEach((s) => so.observe(s));
+})();
+// ---- elevations / eye-level switch
+$$(".mode button").forEach((b) => b.addEventListener("click", () => {
+  $$(".mode button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  $$("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== b.dataset.mode; });
+}));
 })();
 </script>
 </body>
